@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "colorfloor",
+  "version": "${version}",
+  "name": "Color Floor Survival",
+  "description": "Every round you must stand on a block of the chosen color, or all other blocks around you temporarily disappear!",
+  "authors": [
+    "Obino4ek"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.colorfloor.ColorFloorMod"
+    ],
+    "client": [
+      "com.colorfloor.ColorFloorClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
